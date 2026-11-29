@@ -1,0 +1,101 @@
+/* Element Selectors */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h2 {
+  color: #0f766e;
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #ccfbf1;
+  color: #115e59;
+}
+
+footer {
+  background-color: #134e4a;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* ID Selector */
+#course-header {
+  background-color: #0f766e;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+/* Border, Margin, and Padding around Course Information Section */
+.course-container {
+  max-width: 780px;
+  background-color: #ffffff;
+  border: 2px solid #0f766e;
+  border-radius: 10px;
+  padding: 2rem;
+  margin: 2rem auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Demonstrating display: block */
+.course-banner {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.details-box {
+  background-color: #f0fdfa;
+  border-left: 4px solid #0f766e;
+  padding: 1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+
+/* Demonstrating display: inline */
+.badge-inline {
+  display: inline;
+  background-color: #ccfbf1;
+  color: #115e59;
+  font-weight: bold;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Demonstrating display: inline-block */
+.uni-link {
+  display: inline-block;
+  background-color: #0f766e;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.45rem 0.9rem;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.uni-link:hover {
+  background-color: #115e59;
+}

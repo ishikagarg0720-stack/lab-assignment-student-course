@@ -1,0 +1,99 @@
+/* Element Selectors */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0 0 0.75rem 0;
+}
+
+footer {
+  background-color: #0f172a;
+  color: #ffffff;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+
+/* ID Selector */
+#main-header {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  text-align: center;
+  padding: 1.5rem 1rem;
+}
+
+/* Demonstrating display: inline-block */
+nav a {
+  display: inline-block;
+  color: #ffffff;
+  background-color: #1e40af;
+  text-decoration: none;
+  padding: 0.45rem 1rem;
+  margin: 0 0.4rem;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  background-color: #172554;
+}
+
+/* CSS Box Model (width, height, padding, border, margin) */
+.card-box {
+  width: 340px;
+  height: auto;
+  padding: 1.75rem;
+  border: 2px solid #2563eb;
+  margin: 2rem auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Demonstrating display: block */
+.avatar {
+  display: block;
+  margin: 0 auto 1rem auto;
+  border-radius: 50%;
+  border: 3px solid #2563eb;
+  object-fit: cover;
+}
+
+/* Demonstrating display: inline */
+.course-tag {
+  display: inline;
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-size: 0.9rem;
+  font-weight: bold;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+
+.bio {
+  font-size: 0.95rem;
+  color: #475569;
+  margin-top: 1rem;
+}
+
+.info-section {
+  max-width: 650px;
+  background-color: #ffffff;
+  padding: 1.5rem;
+  margin: 1.25rem auto;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.info-section h3 {
+  color: #1d4ed8;
+  margin-top: 0;
+}
